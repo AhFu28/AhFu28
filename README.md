@@ -1,28 +1,15 @@
-<div align="center">
+## Hi, I'm Ahmad Fuadi 👋
 
-<!-- Self-hosted Header Banner (100% reliable on GitHub) -->
-<img src="./assets/header.svg" width="100%" alt="Ahmad Fuadi — AI & Data Enthusiast" />
-
-<br/><br/>
-
-<!-- Connect Badge (LinkedIn Only) -->
-<a href="https://www.linkedin.com/in/ahmadfuadi28/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-Ahmad%20Fuadi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-
-</div>
-
----
-
-### 👋 About Me
-
-Hi, I'm **Ahmad Fuadi** — an **AI & Data Enthusiast** based in Indonesia.
+**AI & Data Enthusiast** · *AI-Augmented Builder*
 
 > *"Building practical tools for data, market analysis, and workflow automation through AI-augmented development & agent orchestration."*
 
 - 🤖 **Focus**: AI Agent Workflows, Market & Trading Systems, Data Analytics
 - ⚡ **Approach**: YAGNI-first, fast iteration, and human-in-the-loop AI orchestration
-- 🌐 **Connect**: [linkedin.com/in/ahmadfuadi28](https://www.linkedin.com/in/ahmadfuadi28/)
+
+<a href="https://www.linkedin.com/in/ahmadfuadi28/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-Ahmad%20Fuadi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
 
 ---
 
