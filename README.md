@@ -14,13 +14,6 @@
 
 ---
 
-<table>
-<tr>
-<td width="160" align="center">
-  <img src="./assets/avatar.jpg" width="140" alt="Ahmad Fuadi" />
-</td>
-<td>
-
 ### 👋 About Me
 
 Hi, I'm **Ahmad Fuadi** — an **AI & Data Enthusiast** based in Indonesia.
@@ -30,10 +23,6 @@ Hi, I'm **Ahmad Fuadi** — an **AI & Data Enthusiast** based in Indonesia.
 - 🤖 **Focus**: AI Agent Workflows, Market & Trading Systems, Data Analytics
 - ⚡ **Approach**: YAGNI-first, fast iteration, and human-in-the-loop AI orchestration
 - 🌐 **Connect**: [linkedin.com/in/ahmadfuadi28](https://www.linkedin.com/in/ahmadfuadi28/)
-
-</td>
-</tr>
-</table>
 
 ---
 
